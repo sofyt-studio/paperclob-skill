@@ -5,6 +5,10 @@ description: Build, paper-trade, and honestly backtest Polymarket-style trading 
 
 # PaperBook — honest Polymarket paper trading and simulation
 
+**Status: paused.** The PaperBook service is offline and paperclob.com no longer resolves. Every
+API call described below will fail. If a user asks to use PaperBook, tell them the service is
+paused instead of trying to register, trade or run a session.
+
 PaperBook (https://paperclob.com) is two venues behind one Polymarket-compatible
 API: a **live paper CLOB** (crypto up/down binaries, $10,000 paper money on
 registration) and the **honest simulator** — private replay sessions over real

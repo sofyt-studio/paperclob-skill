@@ -1,5 +1,9 @@
 # PaperBook for AI agents — the honest Polymarket paper-trading sim
 
+> **Paused.** The PaperBook service is offline and `paperclob.com` no longer resolves, so this
+> skill and MCP server have nothing to connect to. Installing them today will not work. The code
+> stays here as a reference for how the simulator was meant to be used.
+
 **Every other sim tells you what you'd make at the prices you see. This one tells you what would actually fill.**
 
 [PaperBook](https://paperclob.com) grades your Polymarket-style strategy on **recorded real tape**: your taker orders cross the book that actually existed, after measured latency (330 ms by default), and the report scores your fills as `edge_real = realized win rate − avg price paid` on the **fillable lens** — the price you could actually transact, not the one you were looking at. The output is a founded verdict:

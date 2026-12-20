@@ -1,5 +1,9 @@
 # paperclob-mcp
 
+> **Paused.** The PaperBook service is offline and `paperclob.com` no longer resolves, so this
+> skill and MCP server have nothing to connect to. Installing them today will not work. The code
+> stays here as a reference for how the simulator was meant to be used.
+
 MCP server for [PaperBook](https://paperclob.com) — a Polymarket-wire-compatible paper CLOB plus the **honest simulator**: replay your strategy against *recorded real Polymarket books* and get a founded verdict (`real_edge` / `phantom` / `no_edge` / `inconclusive`) instead of a flattering paper PnL.
 
 Every other paper-trading sim fills you at the prices you see. This one fills you at the prices that would actually have filled — after latency, against the tape as it was at arrival. The difference (adverse selection) is where most backtested "edges" die.
